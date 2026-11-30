@@ -18,7 +18,6 @@ from sqlalchemy import (
     Table,
     create_engine,
 )
-from sqlalchemy.engine import Engine
 from sqlalchemy.sql import insert
 
 

@@ -1,11 +1,8 @@
 from __future__ import annotations
 
-import json
 import subprocess
 from pathlib import Path
 from typing import Dict, Optional
-
-import numpy as np
 
 from ttsbench.utils.audio import clipping_percent, duration_seconds, read_audio, rms_db
 
