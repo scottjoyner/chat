@@ -31,7 +31,7 @@ Local Git Workflows:
 │ scottjoyner/lms          ← LM Studio homelab                                │
 │ scottjoyner/phonelog     ← Phone logging                                    │
 │ scottjoyner/tts          ← Text-to-speech                                   │
-│ scottjoyner/stt          ← Speech-to-speech                                 │
+│ scottjoyner/stt          ← Speech-to-text                                   │
 │ scottjoyner/auto-assist  ← Auto-assist                                      │
 │ scottjoyner/rustdesk     ← Remote desktop (fork)                            │
 │ scottjoyner/fleet        ← Fleet management                                 │
